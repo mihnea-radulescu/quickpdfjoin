@@ -11,10 +11,13 @@
 	<developer id="io.github.mihnea_radulescu">
 		<name>Mihnea Rădulescu</name>
 	</developer>
+
 	<url type="homepage">https://github.com/mihnea-radulescu/quickpdfjoin</url>
 	<url type="bugtracker">https://github.com/mihnea-radulescu/quickpdfjoin/issues</url>
 	<url type="vcs-browser">https://github.com/mihnea-radulescu/quickpdfjoin</url>
+
 	<launchable type="desktop-id">io.github.mihnea_radulescu.quickpdfjoin.desktop</launchable>
+
 	<content_rating type="oars-1.1" />
 
 	<supports>
@@ -49,6 +52,11 @@
 	</screenshots>
 
 	<releases>
+		<release version="1.2026.12.11" date="2026-12-11">
+			<description>
+				<p>Updated application framework</p>
+			</description>
+		</release>
 		<release version="1.2026.12.07" date="2026-12-07">
 			<description>
 				<p>Updated application libraries</p>
