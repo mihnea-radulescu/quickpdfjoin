@@ -54,6 +54,14 @@
 	</screenshots>
 
 	<releases>
+		<release version="1.2026.12.16" date="2026-12-16">
+			<description>
+				<ul>
+					<li>Improved Wayland support</li>
+					<li>Updated application libraries</li>
+				</ul>
+			</description>
+		</release>
 		<release version="1.2026.12.11" date="2026-12-11">
 			<description>
 				<p>Updated application framework</p>
